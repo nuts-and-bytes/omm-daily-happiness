@@ -1,39 +1,21 @@
-# 哦莫日常 · omm-daily-happiness
+<div align="center">
 
-一个日常记录网页原型，包含心情、待办和自我探索问题。这个仓库保存单文件构建快照，适合直接预览。
+# 哦莫日常 · omm-daily-happiness（历史副本 · 已归档）
 
-[打开网页](https://omm-daily-happiness.vercel.app/) · [相关快照仓库](https://github.com/nuts-and-bytes/omm-daily-happy) · [English](#english)
+**本仓库为早期单文件网页原型的历史副本，已统一归档。**
 
-## 当前内容
+<p>
+  <a href="https://github.com/nuts-and-bytes/omm-daily-happy"><strong>前往统一留档仓库 omm-daily-happy ↗</strong></a> ·
+  <a href="https://heystone.site/">访问 stone 个人网站</a>
+</p>
 
-- `index.html`：已内联脚本和样式的页面产物。
-- 日常界面包含心情、待办、自我探索与记录入口，使用浏览器 LocalStorage 保存相关状态。
-- 还保留了历史调剂信息展示模块；其中静态数据不是实时采集结果，请以院校官方信息为准。
+</div>
 
-两个快照并非完全相同，历史 AI 请求接口和响应处理存在差异。本说明不指定其中任何一个为后续开发主仓库，也不自动合并或删除它们。
+---
 
-## 本地预览
+该仓库与 [`omm-daily-happy`](https://github.com/nuts-and-bytes/omm-daily-happy) 同属 2026 年 3 月的「哦莫日常」单文件构建快照。为保持公开仓库列表整洁，现统一保留 `omm-daily-happy` 作为早期脚印留档，并将本仓库归档只读。
 
-需要 Python 3。
+- 历史原型预览：[`omm-daily-happy`](https://nuts-and-bytes.github.io/omm-daily-happy/)
+- 后续持续打磨的作品：[Product Quest](https://github.com/nuts-and-bytes/Product-quest) · [铁证 IRONPROOF](https://github.com/nuts-and-bytes/tiezheng) · [Daily Tree](https://github.com/nuts-and-bytes/daily-tree) · [Word Universe](https://github.com/nuts-and-bytes/word-universe)
 
-```sh
-git clone https://github.com/nuts-and-bytes/omm-daily-happiness.git
-cd omm-daily-happiness
-python3 -m http.server 8000
-```
-
-打开 <http://localhost:8000/>。仓库未提供原始组件、依赖清单或构建脚本，不适合按常规 React 源码项目运行 `npm install`。
-
-## 边界
-
-- 本次已将历史 HTML 中内嵌的 AI 凭据替换为占位符；AI 按钮会提示尚未配置，不提供可用的内置服务密钥。
-- 从当前文件移除凭据不等于撤销凭据，也不会清除 Git 历史；历史凭据仍需在服务商处撤销或轮换。
-- 重新启用 AI 前，应先恢复可维护源码并设置服务端凭据管理，不把密钥重新打包进公开 HTML。
-- 本地状态不自动同步；清除浏览器数据可能丢失记录。未验证完整移动端、AI 服务或实时数据能力。
-- 当前没有独立 `LICENSE` 文件，许可证待维护者明确。
-
-## English
-
-A single-file snapshot of a daily reflection prototype with mood, tasks and self-reflection prompts. [Open the page](https://omm-daily-happiness.vercel.app/) or serve this repository with `python3 -m http.server 8000`.
-
-The repository contains a built HTML artifact rather than editable React source. The historical embedded AI credential has been replaced with a placeholder; AI calls are not configured. Removal does not revoke an exposed credential or erase Git history. Browser data has no automatic sync, and the included historical information module is not a live data feed. No standalone LICENSE file is currently present.
+> Archived historical duplicate of [`omm-daily-happy`](https://github.com/nuts-and-bytes/omm-daily-happy). Preserved read-only for history; see [heystone.site](https://heystone.site/) for active projects.
